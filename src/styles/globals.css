@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Outfit:wght@400;700;900&family=Noto+Sans+JP:wght@400;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: 'DM Sans', 'Noto Sans JP', sans-serif;
+  --font-serif: 'DM Sans', serif;
+  --font-display: 'Outfit', 'Noto Sans JP', system-ui;
+  --foreground: #813405; /* cacao */
+  --background: #FBF8F1; /* cream */
+}
+
+body {
+  color: var(--foreground);
+  background-color: var(--background);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FBF8F1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(129, 52, 5, 0.2);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #813405;
+}
+
+/* Glassmorphism Classes */
+.glass {
+  background: rgba(251, 248, 241, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-dark {
+  background: rgba(129, 52, 5, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Marquee scrolling utility */
+.marquee-content {
+  display: flex;
+  white-space: nowrap;
+}
+
+/* Selection colors */
+::selection {
+  background-color: #D45113;
+  color: #FBF8F1;
+}
+
+/* Custom styles for input focus */
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #D45113;
+  box-shadow: 0 0 0 2px rgba(212, 81, 19, 0.15);
+}
